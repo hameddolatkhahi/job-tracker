@@ -1,9 +1,17 @@
 {
-  "updated_at": "2026-11-29T15:58:09.431084+00:00",
+  "updated_at": "2026-11-30T19:53:22.058840+00:00",
   "keywords": {
     "learning technologist": {
-      "jobs": [],
-      "count": 0,
+      "jobs": [
+        {
+          "title": "Senior Learning Technologist (867541)",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DTS596/senior-learning-technologist-867541"
+        }
+      ],
+      "count": 1,
       "search_url": "https://www.jobs.ac.uk/search/?keywords=learning+technologist"
     }
   }
