@@ -1,9 +1,17 @@
 {
-  "updated_at": "2026-12-08T19:15:03.411700+00:00",
+  "updated_at": "2026-12-09T21:57:10.818988+00:00",
   "keywords": {
     "learning technologist": {
-      "jobs": [],
-      "count": 0,
+      "jobs": [
+        {
+          "title": "Senior Lecturer - Academic Learning Technologist",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DTX599/senior-lecturer-academic-learning-technologist"
+        }
+      ],
+      "count": 1,
       "search_url": "https://www.jobs.ac.uk/search/?keywords=learning+technologist"
     }
   }
