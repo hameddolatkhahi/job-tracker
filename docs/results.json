@@ -1,17 +1,31 @@
 {
-  "updated_at": "2026-12-10T23:42:30.758197+00:00",
+  "updated_at": "2026-12-12T00:04:15.325433+00:00",
   "keywords": {
     "learning technologist": {
       "jobs": [
+        {
+          "title": "Assistant Learning Technologist",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DTY132/assistant-learning-technologist"
+        },
         {
           "title": "Senior Lecturer - Academic Learning Technologist",
           "employer": "",
           "location": "",
           "salary": "",
           "url": "https://www.jobs.ac.uk/job/DTX599/senior-lecturer-academic-learning-technologist"
+        },
+        {
+          "title": "Senior Employer Engagement and Partnerships Officer",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DTY260/senior-employer-engagement-and-partnerships-officer"
         }
       ],
-      "count": 1,
+      "count": 3,
       "search_url": "https://www.jobs.ac.uk/search/?keywords=learning+technologist"
     }
   }
