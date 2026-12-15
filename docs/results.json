@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:29:52.073152+00:00",
+  "updated_at": "2026-12-15T03:05:02.058225+00:00",
   "keywords": {
     "learning technologist": {
       "jobs": [
@@ -18,6 +18,13 @@
           "url": "https://www.jobs.ac.uk/job/DTX599/senior-lecturer-academic-learning-technologist"
         },
         {
+          "title": "Degree Apprenticeship Workplace Reviewer in Engineering",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DTY842/degree-apprenticeship-workplace-reviewer-in-engineering"
+        },
+        {
           "title": "Senior Employer Engagement and Partnerships Officer",
           "employer": "",
           "location": "",
@@ -25,7 +32,7 @@
           "url": "https://www.jobs.ac.uk/job/DTY260/senior-employer-engagement-and-partnerships-officer"
         }
       ],
-      "count": 3,
+      "count": 4,
       "search_url": "https://www.jobs.ac.uk/search/?keywords=learning+technologist"
     }
   }
