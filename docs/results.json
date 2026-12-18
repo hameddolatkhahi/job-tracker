@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:55:57.400146+00:00",
+  "updated_at": "2026-12-18T13:33:37.591229+00:00",
   "keywords": {
     "learning technologist": {
       "jobs": [
@@ -30,9 +30,23 @@
           "location": "",
           "salary": "",
           "url": "https://www.jobs.ac.uk/job/DTY260/senior-employer-engagement-and-partnerships-officer"
+        },
+        {
+          "title": "Project Manager",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DTZ895/project-manager"
+        },
+        {
+          "title": "Portfolio Project Manager",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DTZ879/portfolio-project-manager"
         }
       ],
-      "count": 4,
+      "count": 6,
       "search_url": "https://www.jobs.ac.uk/search/?keywords=learning+technologist"
     }
   }
