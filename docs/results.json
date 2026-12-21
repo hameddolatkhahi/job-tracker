@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:59:25.476527+00:00",
+  "updated_at": "2026-12-21T16:30:45.189591+00:00",
   "keywords": {
     "learning technologist": {
       "jobs": [
@@ -32,6 +32,13 @@
           "url": "https://www.jobs.ac.uk/job/DTY260/senior-employer-engagement-and-partnerships-officer"
         },
         {
+          "title": "Senior Quantum Applications Engineer - Photonics Specialist",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DUA801/senior-quantum-applications-engineer-photonics-specialist"
+        },
+        {
           "title": "Project Manager",
           "employer": "",
           "location": "",
@@ -44,9 +51,37 @@
           "location": "",
           "salary": "",
           "url": "https://www.jobs.ac.uk/job/DTZ879/portfolio-project-manager"
+        },
+        {
+          "title": "Senior Quantum Algorithms Engineer - Quantum Error Correction",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DUA824/senior-quantum-algorithms-engineer-quantum-error-correction"
+        },
+        {
+          "title": "Senior Quantum Algorithms Engineer - Benchmarking &amp; Verification",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DUA834/senior-quantum-algorithms-engineer-benchmarking-and-verification"
+        },
+        {
+          "title": "Senior Quantum Algorithms Engineer",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DUA855/senior-quantum-algorithms-engineer"
+        },
+        {
+          "title": "Senior Quantum Scientist (Trapped Ions)",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DUA735/senior-quantum-scientist-trapped-ions"
         }
       ],
-      "count": 6,
+      "count": 11,
       "search_url": "https://www.jobs.ac.uk/search/?keywords=learning+technologist"
     }
   }
