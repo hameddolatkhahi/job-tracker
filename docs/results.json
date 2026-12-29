@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:26:41.557618+00:00",
+  "updated_at": "2026-12-29T15:33:47.627387+00:00",
   "keywords": {
     "learning technologist": {
       "jobs": [
@@ -53,6 +53,13 @@
           "url": "https://www.jobs.ac.uk/job/DTZ879/portfolio-project-manager"
         },
         {
+          "title": "Senior Quantum Algorithms Engineer",
+          "employer": "",
+          "location": "",
+          "salary": "",
+          "url": "https://www.jobs.ac.uk/job/DUA855/senior-quantum-algorithms-engineer"
+        },
+        {
           "title": "Senior Quantum Algorithms Engineer - Benchmarking &amp; Verification",
           "employer": "",
           "location": "",
@@ -65,13 +72,6 @@
           "location": "",
           "salary": "",
           "url": "https://www.jobs.ac.uk/job/DUA824/senior-quantum-algorithms-engineer-quantum-error-correction"
-        },
-        {
-          "title": "Senior Quantum Algorithms Engineer",
-          "employer": "",
-          "location": "",
-          "salary": "",
-          "url": "https://www.jobs.ac.uk/job/DUA855/senior-quantum-algorithms-engineer"
         },
         {
           "title": "Senior Quantum Scientist (Trapped Ions)",
